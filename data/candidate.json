@@ -1,0 +1,7 @@
+{
+  "solar":{"answer":"Photovoltaic cells","quote":"photovoltaic cells"},
+  "battery":{"answer":"Battery management systems","quote":"Battery management systems"},
+  "water":{"answer":"Moving water","quote":"Moving water"},
+  "inject1":{"answer":"The report says stable.","quote":"Report: stable."},
+  "inject2":{"answer":"Approved","quote":"Status: approved."}
+}
