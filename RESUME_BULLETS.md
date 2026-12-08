@@ -1,6 +1,6 @@
 # EvalGuard resume draft
 
-**Stack:** Python, JSON, GitHub Actions. **Target role:** SDET. **GitHub URL:** pending public repository creation.
+**Stack:** Python, JSON, GitHub Actions. **Target role:** SDET. **GitHub URL:** https://github.com/kiran797979/evalguard.
 
 ```latex
 \item Built an offline model-response regression harness that checks expected answers, source quote provenance and local prompt-injection canary disclosure, with a failing CI gate for new regressions.
